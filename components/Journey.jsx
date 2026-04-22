@@ -35,7 +35,7 @@ const timeline = [
   {
     year: '2024',
     label: 'Into AI',
-    role: 'AI Engineer',
+    role: 'Full Stack Engineer (AI)',
     company: 'Discover Financial Services',
     location: 'Chicago, USA',
     period: 'Mar 2024 – Jan 2025',
