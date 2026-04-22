@@ -48,7 +48,7 @@ const timeline = [
   {
     year: '2025',
     label: 'The Future',
-    role: 'AI Engineer',
+    role: 'Full Stack Engineer (AI)',
     company: 'Linq',
     location: 'Alabama, USA',
     period: 'Jan 2025 – Present',
